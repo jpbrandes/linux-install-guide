@@ -4,7 +4,7 @@ Um guia de como instalar qualquer sistema operacional Linux.
 ---
 
 # Linux-Material
-Uma pasta composta de todo o material desenvoldio para instalação de Linux.
+Uma pasta composta de todo o material desenvolvido para instalação de Linux.
 
 ---
 
